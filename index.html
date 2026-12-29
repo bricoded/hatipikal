@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hatipikal | Fitness and nutrition coaching for the whole day</title>
+<meta name="description" content="Training, meals, check-ins and an AI assistant in one app, with a real coach behind it. Walk through a day with Hatipikal.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hatipikal | Coaching for the whole day">
+<meta property="og:description" content="Training, meals, check-ins and an AI assistant in one app, with a real coach behind it.">
+<meta property="og:image" content="https://bricoded.github.io/hatipikal/img/share.jpg">
+<meta property="og:url" content="https://bricoded.github.io/hatipikal/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a2f38">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+<link rel="modulepreload" href="js/main.js">
+<link rel="modulepreload" href="vendor/three.module.min.js">
+<link rel="modulepreload" href="vendor/three.core.min.js">
+</head>
+<body data-ink="light" data-place="day" class="is-loading">
+<a class="skip" href="#contact" data-t="skip">Skip to contact</a>
+
+<div class="loader" id="loader" role="status" aria-label="Loading">
+  <div class="loader__sky"></div>
+  <p class="loader__time" id="loader-time">00:00</p>
+</div>
+
+<canvas id="stage" aria-hidden="true"></canvas>
+
+<header class="top">
+  <a class="word" href="#day" id="word" aria-label="hatipikal">hatipikal</a>
+  <nav class="top__nav" id="nav" aria-label="Main">
+    <a href="#for" data-t="nav.for">Clients and coaches</a>
+    <a href="#tools" data-t="nav.tools">Modules</a>
+    <a href="#contact" data-t="nav.contact">Contact</a>
+  </nav>
+  <div class="top__end">
+    <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="es" aria-pressed="false">ES</button></div>
+    <a class="door" data-app data-t="nav.cta" href="https://app.hatipikal.com/en">Open the app</a>
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="sheet"><span data-t="nav.menu">Menu</span></button>
+  </div>
+</header>
+<div class="sheet" id="sheet" hidden>
+  <a href="#day" data-t="nav.day">The day</a>
+  <a href="#for" data-t="nav.for">Clients and coaches</a>
+  <a href="#tools" data-t="nav.tools">Modules</a>
+  <a href="#contact" data-t="nav.contact">Contact</a>
+  <a class="door" data-app data-t="nav.cta" href="https://app.hatipikal.com/en">Open the app</a>
+</div>
+
+<main>
+  <section class="day" id="day">
+    <div class="day__pin">
+      <div class="hero" id="hero">
+        <h1 class="big" id="hero-h">Coaching for the whole day</h1>
+        <div class="hero__side"><p data-t="hero.p">Training, meals, check-ins and an AI assistant in one app, with a real coach behind it.</p><a class="door" data-app data-t="nav.cta" href="https://app.hatipikal.com/en">Open the app</a></div>
+      </div>
+      <div class="stops" id="stops"><!--s--><article class="stop is-off"><h2>Your weigh-in, already logged</h2><p>Your weight and body composition go straight to your progress chart. You and your coach look at the same numbers.</p></article><article class="stop is-off"><h2>The whole plan, on one screen</h2><p>Today’s workout, your meals, your habits and your coach’s notes. No more digging through chats for a PDF.</p></article><article class="stop is-off"><h2>Lunch is already decided</h2><p>A meal plan built around food you like, with the shopping list written for you. No time to cook? Swap the dish.</p></article><article class="stop is-off"><h2>A little heavier every week</h2><p>Sessions that fit your equipment and your level. Log each set and watch the load go up.</p></article><article class="stop is-off"><h2>Small questions, quick answers</h2><p>The AI assistant knows your plan and your logs, so it can help at any hour. Your coach handles the big decisions.</p></article><article class="stop is-off"><h2>Close the day, sleep well</h2><p>Steps, water, sleep and habits in one short review. See you at 07:30.</p></article><!--e--></div>
+    </div>
+  </section>
+
+  <section class="again" id="again">
+    <h2 class="again__h" id="again-h">One good day is typical. The next one is hatipikal.</h2>
+    <p class="again__p" data-t="again.p">Clients and coaches work from the same plan, so the good days add up.</p>
+  </section>
+
+  <section class="for" id="for">
+    <div class="for__pin">
+      <div class="for__copy">
+        <div class="seg" role="tablist" id="for-tabs"><button type="button" role="tab" id="tab-clients" aria-controls="panel-clients" aria-selected="true">For clients</button><button type="button" role="tab" id="tab-coaches" aria-controls="panel-coaches" aria-selected="false" tabindex="-1">For coaches</button></div>
+        <div class="for__panels" id="for-panels"><!--s--><section class="panel"><h2>Your day, all in one place</h2><dl><dt>Training that fits</dt><dd>Gym or home programmes with clear progression and quick logging.</dd><dt>Meals and shopping lists</dt><dd>A plan made for you, and the list that goes with it.</dd><dt>Progress and habits</dt><dd>Body changes, steps, habits and challenges on one timeline.</dd><dt>AI between check-ins</dt><dd>Meal swaps, reminders and answers based on your own plan.</dd></dl></section><section class="panel"><h2>Every client, side by side</h2><dl><dt>Clients and leads</dt><dd>From first message to active client, in one panel.</dd><dt>Quick plan building</dt><dd>Nutrition plans, training blocks and recurring check-ins.</dd><dt>Group challenges</dt><dd>Live scoreboards that keep people coming back.</dd><dt>AI for the routine</dt><dd>It answers the everyday questions. You do the coaching.</dd></dl></section><!--e--></div>
+      </div>
+      <p class="for__hint" data-t="for.hint">Every window is a client. Point at one.</p>
+      <p class="tag" id="tag" aria-hidden="true"></p>
+    </div>
+  </section>
+
+  <section class="tools" id="tools">
+    <div class="tools__head"><h2 class="mid" data-t="tools.h">Built to impress clients</h2><div class="tools__lead"><p data-t="tools.p">Click any module to explore how it works inside the Hatipikal experience.</p><p data-t="tools.note">Each one has a working demo, with sample data.</p></div></div>
+    <div class="grid" id="grid"><!--s--><article class="mod"><div class="mod__main"><h3>Smart Body Evolution</h3><p>Metrics, Analytics</p><p>Turn raw weigh-ins into clear visual transformation stories with trend lines, body composition metrics, and celebration milestones.</p><p>Clients lose motivation when progress feels invisible across isolated notes and camera rolls.</p><p>Automated visual curves, side-by-side milestone tracking, and coach check-in summaries keep momentum unmistakable.</p></div></article><article class="mod"><div class="mod__main"><h3>Unified Coach Command</h3><p>Coaching, Mobile & Web</p><p>Replace messy chat threads with one sleek workspace for leads, active plans, check-in reviews, and challenge management.</p><p>Managing dozens of clients across spreadsheets, email, and messaging apps drains hours every week.</p><p>Centralized client cards, status badges, and instant updates let coaches scale personal attention without burnout.</p></div></article><article class="mod"><div class="mod__main"><h3>Adaptive Training Engine</h3><p>Strength, Progression</p><p>Structured strength blocks, timers, progressive load tracking, and clear session goals designed for zero friction on the gym floor.</p><p>Clunky workout sheets break focus mid-session and lead to skipped logs.</p><p>Fast one-tap logging, clean set pacing, and real-time completion bars turn every workout into visible momentum.</p></div></article><article class="mod"><div class="mod__main"><h3>Nutrition & Auto-Lists</h3><p>Nutrition, Lifestyle</p><p>Vibrant, flexible meal plans that automatically build organized grocery lists aligned with each client's weekly targets.</p><p>Rigid dieting fails quickly when shopping and planning feel like a second job.</p><p>Dynamic ingredient aggregation, macro balance indicators, and practical swaps make healthy consistency natural.</p></div></article><article class="mod"><div class="mod__main"><h3>24/7 AI Coaching Assistant</h3><p>AI Tech, Automation</p><p>Context-aware AI support grounded in the client's real nutrition plan, workout schedule, and coaching preferences.</p><p>Clients have small questions late at night or in the grocery aisle when coaches are offline.</p><p>Instant guided responses keep clients on track 24/7 while keeping the human coach firmly at the center.</p></div></article><article class="mod"><div class="mod__main"><h3>Habits, Challenges & Vitality</h3><p>Community, Retention</p><p>Daily rings, steps integration, recovery rhythms, and energized community challenges that transform workouts into lifestyle identity.</p><p>Short-term programs drop off sharply once the initial excitement fades.</p><p>Shared challenge momentum, visible streaks, and vitality feedback build long-term loyalty and organic referrals.</p></div></article><!--e--></div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="contact__in">
+      <div class="contact__copy"><h2 class="mid" id="contact-h">It’s 22:00, and tomorrow starts at 07:30</h2><p data-t="contact.p">Want Hatipikal for your clients, your gym or yourself? Tell us a little and we’ll write back.</p><a class="mail" id="mail" href="#"></a><div class="social" id="social"></div></div>
+      <form class="form" id="form" novalidate></form>
+    </div>
+    <footer class="foot"><p data-t="foot">© 2026 Hatipikal, Miriampdmoda Coaching SL. Marbella, Spain.</p><a class="word" href="#day" aria-label="hatipikal">hatipikal</a></footer>
+  </section>
+</main>
+
+<div class="rail" id="rail" aria-label="Hours of the day" role="navigation">
+  <div class="rail__scale" id="rail-scale"><span class="rail__sun" id="rail-sun"></span><span class="rail__now" id="rail-now"></span></div>
+  <p class="rail__time" id="rail-time" aria-hidden="true">06:50</p>
+  <button class="rail__sound" id="sound" type="button" aria-pressed="false"><span></span><span></span><span></span></button>
+</div>
+<p class="hint" id="hint" data-t="hero.hint">Move the pointer, move the sun</p>
+<noscript><style>.loader{display:none}body{overflow:auto!important}</style></noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
